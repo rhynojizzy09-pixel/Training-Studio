@@ -1,0 +1,1136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');;
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+.Studio{
+    height: auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+   background:transparent;
+     z-index: 3;
+     box-shadow: 7px 35px 14px 0px rgba(0,0,0,0.1);
+   
+    
+}
+
+.Studio .logo h1{
+    font-size: 32px;
+    cursor: pointer;
+
+}
+
+.Studio span {
+      color: #ed563b;
+}
+.Studio ul{
+    display: flex;
+    gap: 40px;
+    justify-items: center;
+
+}
+
+
+
+li{
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  letter-spacing: 2px;
+  color: white;
+  
+  
+}
+
+li:first-child{
+    color: red;
+}
+
+li:hover{
+    color: orangered;
+
+}
+
+.navi {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.navi button{
+    padding: 10px 20px;
+    background-color: #ed563b;
+    cursor: pointer;
+    border: none;
+    color: white;
+    
+    
+}
+
+.Studio a{
+    color: white;
+    text-decoration-line: none;
+    
+
+}
+
+.Studio a:hover{
+    color: #ed563b;
+    
+}
+
+.Harder{
+    height:auto;
+    width: auto;
+    text-align: center;
+    background-color: #5d656e;
+    position: relative;
+    bottom: 89px;
+    z-index: -1;
+   
+
+}
+
+.Harder video{
+    min-width: 100%;
+    min-height: 100vh;
+    max-width: 100%;
+    max-height: 120vh;
+    object-fit: cover
+}
+
+.Harder h4{
+     font-size: 18px;
+     color: white;
+    font-weight: 800;
+}
+
+.Harder h1{
+    margin-top: 20px;
+    font-size: 84px ;
+    font-weight: 800;
+    color: white;
+}
+
+.Harder span{
+    color: #ed563b;
+}
+
+.Harder button{
+    margin-top: 20px;
+    height: 8vh;
+    padding: 0px 18px;
+    background-color:#ed563b;
+
+    border: none;
+}
+
+.Harder a{
+    color: white;
+    font-size: 15px ;
+    font-weight: 400;
+    text-decoration-line: none;
+}
+
+.text {
+    position: absolute;
+    background-color: rgba(35, 45, 57, 0.8);
+    width: 100%;
+    height: 100%;
+    top: 0;
+    align-content: center;
+  
+}
+
+.program{
+    height: auto;
+    width: 100%;
+
+    
+}
+
+
+.program-top{
+    height: 20vh ;
+  text-align: center;
+  align-content:flex-end ;
+}
+
+.program h1{
+    color:#232d39;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom:20px ;
+}
+
+.program-top p {
+    
+}
+
+.program span{
+    color: #ed563b;
+}
+
+.Discover{
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px
+}
+
+
+
+.img{
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
+     width: 40%;
+    height: auto;
+  
+
+}
+.img img{
+    height: 100px;
+
+}
+.word{
+    display: flex;
+    flex-direction: column;
+}
+
+.word h3{
+    font-size: 17px;
+    font-weight: 600;
+    color: #313039;
+}
+
+.word p{
+    font-size: 15px;
+    font-weight: 400;
+     color: #7a7e87;
+     line-height: 25px;
+}
+
+.word h5{
+    color: #ee563b;
+
+}
+.word span{
+    color: blue;
+}
+.img2{
+    width: 40%;
+    height: auto;
+    display: flex;
+    gap: 30px;
+    padding-bottom: 30px;
+    align-content: center;
+}
+
+.word2{
+    display: flex;
+    flex-direction: column;
+
+}
+.word2 span{
+    color: blue;
+}
+
+.img2 img{
+    height: 100px;
+    
+
+}
+
+.word2 h3{
+    font-size: 19px;
+    font-weight: 600;
+    color: #29292b;
+}
+
+.word2 p{
+    font-size: 15px;
+    font-weight: 400;
+    color: #7a7e87;
+      line-height: 25px;
+      margin:5px 0px;
+}
+
+.word2 h5{
+     color: #ee563b;
+}
+
+.img3{
+    display: flex;
+    gap: 7%;
+}
+    
+
+.img3 img{
+     height: 100px;
+    width: 18%;
+}
+
+.word3 h3{
+    font-size: 19px;
+    font-weight: 600;
+    color: #29292b;
+}
+
+.word3 p{
+    font-size: 15px;
+    font-weight: 400;
+    color: #cbcccb;
+}
+
+.word3 h5{
+     color: #ee563b;
+}
+
+.img3{
+    display: flex;
+    gap: 7%;
+}
+    
+
+.img3 img{
+     height: 100px;
+    width: 18%;
+}
+
+.word3 h3{
+    font-size: 13px;
+    font-weight: 600;
+    color: #29292b;
+}
+
+.word4 p{
+    font-size: 15px;
+    font-weight: 400;
+    color: #cbcccb;
+}
+
+.word4 h5{
+     color: #ee563b;
+}
+
+
+.think{
+    height: auto;
+    width: auto;
+    margin-top: 100px;
+    align-content: center;
+    text-align: center;
+    background:url(./img/bars.jpg);
+    margin-bottom: 50px;
+}
+.thought span{
+    color: #ed563b;
+    
+}
+.thought h1{
+    font-size: 46px;
+    font-weight: 800;
+    color: white ;
+}
+
+.thought p{
+    font-size: 18px;
+    font-weight: 400;
+    color: white;
+}
+
+.thought button{
+    padding: 14px 20px;
+    border: none;
+    margin-top: 20px;
+    background-color: #ed563b;
+    color: white;
+    
+    
+}
+
+.Classes{
+    height: auto;
+    margin: 30px 0px;
+    text-align: center;
+    align-content: center;
+}
+
+.Classes h1{
+  
+     
+}
+.Classes span{
+    color:#ed563b ;
+
+}
+
+.Classes p{
+    margin-top: 20px;
+    color: #5d656e;
+
+}
+
+.main{
+    height: auto;
+    width: auto;
+    display: flex;
+    gap: 80px;
+    margin-bottom: 100px;
+   
+}
+
+.first-con{
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 35px;
+   
+}
+
+.first-con button{
+     padding: 20px 30px;
+     width: 85%;
+     background-color: #ed563b;
+     border: none;
+     border-radius: 4px;
+    
+
+}
+
+.first-con button h1{
+      font-size: 19px;
+      font-weight: 600;
+      color: white;
+}
+.first-traning{
+    
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    height: 100px;
+    width: 85%;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+    
+
+}
+.first-one{
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    height: 100px;
+    width: auto;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+}
+
+.first-one h2{
+    color: #ed563b;
+    font-size: 19px;
+    letter-spacing: 0.5;
+    font-weight: 600;
+}
+
+.first-one img{
+    transform: rotate(120deg);
+}
+
+.first-traning h2 {
+    color: #232d39;
+    font-size: 19px;
+    letter-spacing: 0.5;
+    font-weight: 600;
+}
+
+.first-traning img{
+   transform: rotate(120deg);
+   
+}
+
+
+.second-con{
+    width: 60%;
+    height: auto;
+}
+
+
+.second-con img{
+   max-width: 98%;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    
+    
+
+}
+
+.second-con h1{
+    font-size: 23px;
+    font-weight: 700;
+    
+    
+}
+
+.second-con p{
+    font-size: 15px;
+    font-weight: 400;
+    margin-top: 25px;
+    color: #7a7a8b;
+    line-height: 25px;
+    
+
+    
+}
+
+
+.second-con button{
+    padding: 15px 20px;
+    margin-top: 28px;
+    background-color: #ed563b;
+    border: none;
+}
+
+.second-con button h2{
+    font-size: 15px;
+    font-weight: 400;
+    color: white;
+}
+
+
+.Schedule{
+    height: auto;
+    text-align: center;
+    padding: 150px 50px;
+    background-image:url(./img/schedule-bg.jpg);
+    
+    
+}
+
+.Schedule h1{
+    font-size: 28px;
+    font-weight: 800;
+    color: white;
+}
+
+.Schedule p {
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 25px;
+    margin-top: 30px;
+    
+}
+
+.Schedule h1 span {
+    color: #ed563b;
+}
+
+.Training{
+    width: 100%;
+      justify-items: center;
+      margin: 30px 0px;
+}
+
+ .Training ul{
+    list-style: none;
+    display: flex;
+    gap: 5px;
+    margin:60px 0px;
+    
+
+}
+
+ .Training li{
+    font-size: 15px;
+    font-weight: 500;
+}
+
+ .Training span {
+    color: white;
+}
+
+ table {
+    width: 80%;
+    border-collapse: collapse;
+     border: 1px solid white;
+     margin-top: 30px;
+   
+}
+
+tr{
+ 
+}
+
+td{
+    padding:30px;
+    border-top: 1px solid white;
+     border-right: 1px solid white;
+     color: white;
+   
+}
+
+.first{
+     border-top: none;
+}
+
+td:last-child{
+    border-right: none;
+}
+
+.Experts{
+    height: auto;
+    text-align: center;
+    margin-top: 7rem;
+
+    
+}
+
+.Experts h1{
+      font-size: 28px;
+    font-weight: 800;
+    color: #232d39;
+}
+
+.Experts h1 span{
+    color: #ed563b;
+     font-size: 28px;
+    font-weight: 800;
+}
+.Experts p{
+     color: #87878b;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 25px;
+    margin-top: 30px;
+}
+
+.house{
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 30px 0px;
+    
+}
+
+.one{
+    height: 80vh;
+    width: 28%;
+    box-shadow:0px 0px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+
+}
+
+.one img {
+height: auto;
+
+}
+
+.one h6{
+    font-size: 13px;
+    font-weight: 500;
+    color: #f7a95b;
+}
+
+.one h2{
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.one p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #7a7a94;
+}
+
+.icon{
+    height: 5vh;
+    gap: 15px;
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.icon img {
+    height: 100%;
+    cursor: pointer;
+}
+
+.icon img:hover{
+    color: #ee563b;
+}
+
+
+
+.Template{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    
+}
+
+.map{
+    height: 100%;
+    width: 50%;
+    
+}
+
+.form-container{
+     height:auto;
+    width: 50%;
+    background:url(./img/contact-bg.jpg);
+    align-content: center;
+    padding: 80px;
+  
+}
+
+
+.form {
+    background-color: #fff;
+    height: auto;
+    width: 100%;
+    border-radius: 10px;
+    padding: 60px;
+    
+}
+
+input{
+    margin: 30px 3px;
+    padding: 7px 4px;
+    border:1px solid #dddddd;
+    color: #dddddd;
+}
+
+.Name{
+    width: 47%;
+}
+
+.Subject {
+    width: 97% ;
+}
+
+textarea{
+    height: 150px;
+    width: 97%;
+    padding: 10px;
+    resize: none;
+    border:1px solid #dddddd;
+}
+
+.form 
+
+.Theme{
+    height: 10vh;
+    width: 100%;
+    text-align: center;
+    
+}
+
+.Theme h6{
+    font-size: 11px;
+    font-weight: 400;
+    color: #4d55a6;
+}
+
+.Theme h6 span{
+    color: #ed563b;
+}
+
+.Theme p{
+    font-size: 11px;
+    font-weight: 400;
+    margin-top: 5px;
+    color: #4d55a6;
+}
+
+.Theme p span{
+     color: #ed563b;
+}
+
+
+
+@media only screen and (max-width: 979px) {
+    
+    .Studio{
+        background-color: #fff;
+      
+    }
+
+    .navi {
+        border: solid red 1px;
+    }
+
+    
+
+    .logo h1 {
+    
+        color: black;
+    }
+
+    .Harder {
+        height: 100vh;
+        text-align: center;
+    
+    }
+
+
+    .text h1{
+        font-size: 66px;
+        padding: 0px 40px;
+        line-height: normal; 
+
+    }
+    .program-top{
+        height: 40vh;
+        justify-items: center;
+        align-content: center;
+    }
+
+    .program-top h1{
+        font-size: 40px;
+        font-weight: 800;
+    }
+
+    .program-top span{
+         font-size: 40px;
+        font-weight: 800;
+    }
+
+    .program-top p{
+        font-size: 21px;
+        font-weight: 400;
+        color: #b2b2b2;
+    }
+
+    .Discover{
+        display: flex;
+        flex-direction: column;
+        margin:0px 20px ;
+        gap: 40px;
+    }
+
+    .img{
+        width: 100%;
+        height: 160px;
+
+    }
+    .img2{
+        width: 100%;
+        height: 160px; 
+    }
+
+    .img2 img{
+        height: 100%;
+    }
+
+    .img p{
+       font-size: 22px;
+        line-height: 40px;
+    }
+
+    .img h3{
+        font-size: 30px;
+    }
+
+
+    .img img{
+        height: 100%;
+    }
+
+
+
+    .word2 h3{
+         font-size: 30px;
+
+
+    }
+
+    .word2 p{
+         font-size: 22px;
+         line-height: 40px;
+
+    }
+
+    .word2 h5{
+        font-size: 20px;
+        font-weight: 500;
+    
+    }
+
+    .thought{
+        object-fit: cover;
+        padding: 120px 0px;
+        background-repeat: no-repeat;
+    
+    }
+
+    .Classes{
+      
+        height: 40vh;
+        
+    }
+
+    .Classes h1{
+        font-size: 42px; 
+        
+    }
+
+    .Classes p{
+        font-size: 17px;
+        font-weight: 400;
+         
+        
+
+    }
+
+    .main{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .first-con{
+    align-items: center;
+    
+        
+    }
+
+
+   .second-con{
+    width: 100%;
+
+   }
+
+   .second-con img{
+    margin: 20px;
+   }
+
+   .Experts{
+    height: 30vh;
+    justify-content: center;
+    align-items: center;
+
+   }
+
+   .Experts h1{
+    font-size: 40px;
+    font-weight: 800;
+   }
+
+   .Experts h1 span{
+    font-size: 40px;
+    font-weight: 800;
+
+   }
+
+   .Experts p{
+    font-size: 16px;
+   }
+
+   .house{
+          display: flex;
+        flex-direction: column;
+        padding: 15px;
+        margin: 3px;;
+        
+   }
+
+   .one{
+    width: 100%;
+    
+
+   }
+
+   .one h6{
+    font-size:19px ;
+    padding-top: 20px;
+
+   }
+
+   .one h2{
+    font-size: 30px;
+    font-weight: 600;
+   }
+
+   .one p{
+    padding-top: 15px;
+    font-size: 22px;
+    line-height: 35px;
+   }
+
+   .icon{
+    margin-top: 20px;
+    
+   }
+
+   .icon img{
+    width: 28px;
+   }
+  
+   .Template{
+    display: flex;
+    flex-direction: column;
+   }
+
+   .form-container{
+    width: 100%;
+   }
+    
+
+}
+
+
+   
+
+
+
+
+ 
+
+ /* @media only screen and (max-width:979px) {
+
+     .Studio{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+       
+     
+      
+      
+    
+    
+
+    
+    
+     .text h1{
+        font-size: 76px;
+        font-weight: 900;
+        line-height: 76.8px;
+        padding-top: 20px;
+        
+        
+    }
+
+    
+
+    .text button{
+        height: 4vh;
+        margin-top: 20px;
+    }
+
+    .program-top{
+        justify-items: center;
+        align-content: center;
+    }
+
+    .Discover{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 40px;
+        gap: 4px;
+
+    }
+
+
+    .word h3{
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    .word p{
+        font-size: 14px;
+        
+
+    }
+
+    .thought{
+        height: 35vh;
+        justify-items: center;
+        align-content: center;
+        padding: 30px;
+    }
+
+    .thought h1{
+        font-size: 36px;
+        font-weight: 800;
+    }
+
+    .thought p{
+        padding-top: 10px;
+        font-size: 17px;
+    }
+       
+    .thought button{
+        font-size: 15px;
+      background-color: #f9735b; 
+    }
+
+    .Classes{
+        height: 20vh;
+    }
+     
+    .Classes h1{
+        font-size: 28px;
+        font-weight: 800;
+    }
+
+    .Classes p{
+        font-size: 14px;
+        padding: 30px;
+        line-height: 25px;
+    }
+    .main{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .first-con{
+        align-items: center;
+    }
+
+
+    .first-traning{
+        justify-content: flex-start;
+        padding-left: 20px;
+    }
+
+    .first-traning img{
+         height: 35px;
+         width: 40px;
+    }
+
+    .second-con{
+        width: 90%;
+        margin: 60px;
+    }
+
+
+ }
+    z
+       
+ 
+
+ 
+
+    
+ 
+ } */
